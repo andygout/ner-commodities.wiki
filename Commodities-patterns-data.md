@@ -118,7 +118,8 @@ The next approach reduced that list to 20 commodities that each had a greater nu
 		{ "LOWER": "gold", "POS": "NOUN" }
 	],
 	[
-		{ "LOWER": "iron", "POS": "NOUN" }
+		{ "LOWER": "iron", "POS": "NOUN" },
+		{ "LOWER": "ore", "POS": "NOUN" }
 	],
 	[
 		{ "LOWER": "lithium", "POS": "NOUN" }
