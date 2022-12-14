@@ -83,7 +83,7 @@ The first list of 40 commodities to train the model on were as follows:
 ]
 ```
 
-The next approach reduced that list to 20 commodities that each had a greater number of articles, which it was acknowledged would be better for training the NER model (~100 articles per commodity for training and validation, with more in addition for testing). It also adapted the format to employ spaCy features to improve precision (see spaCy docs: [Example: Using linguistic annotations](https://spacy.io/usage/rule-based-matching#example1) and [Rule-based entity recognition: Entity Patterns](https://spacy.io/usage/rule-based-matching#entityruler-patterns):
+The next approach reduced that list to 20 commodities that each had a greater number of articles, which it was acknowledged would be better for training the NER model (~100 articles per commodity for training and evaluation, with more in addition for testing). It also adapted the format to employ spaCy features to improve precision (see spaCy docs: [Example: Using linguistic annotations](https://spacy.io/usage/rule-based-matching#example1) and [Rule-based entity recognition: Entity Patterns](https://spacy.io/usage/rule-based-matching#entityruler-patterns):
 ```
 [
 	[
