@@ -1,6 +1,6 @@
 ```js
 {
-	"aluminium-validation": [
+	"aluminium-evaluation": [
 		"03c9844a-6e4f-11e6-a0c9-1365ce54b926",
 		"1731fe56-ff2f-11e6-8d8e-a5e3738f9ae4",
 		"6ecbc462-ca05-11e1-844e-00144feabdc0",
@@ -27,7 +27,7 @@
 		"017e75ca-7560-11dc-b7cb-0000779fd2ac",
 		"035d30a4-2929-11db-9dcc-0000779e2340"
 	],
-	"cattle-validation": [
+	"cattle-evaluation": [
 		"719a5e07-c8fa-45bb-8ce0-5af163c8f838",
 		"28fc1a04-110f-11e1-a95c-00144feabdc0",
 		"64071260-77b2-11dd-be24-0000779fd18c",
@@ -54,7 +54,7 @@
 		"bc2c17fa-5957-3f4c-9d3f-370c4f2e7960",
 		"8fc7da93-85ab-42e8-afcb-e563b081bd12"
 	],
-	"cobalt-validation": [
+	"cobalt-evaluation": [
 		"91c14b2c-068b-11e8-9650-9c0ad2d7c5b5",
 		"58e09d84-2ac2-11e8-9b4b-bc4b9f08f381",
 		"65f13636-6029-11e8-9334-2218e7146b04",
@@ -81,7 +81,7 @@
 		"41654a34-d472-4aa2-bdab-d5a685af800e",
 		"3652b68e-206f-4e3a-9b3a-4d5ec9a285b7"
 	],
-	"cocoa-validation": [
+	"cocoa-evaluation": [
 		"2fce16a6-6076-11e0-9fcb-00144feab49a",
 		"e06225d2-52b0-11e8-b3ee-41e0209208ec",
 		"8fb81fa0-5374-11e3-9250-00144feabdc0",
@@ -108,7 +108,7 @@
 		"43e04d32-e9d1-11e0-bb3e-00144feab49a",
 		"bc9a37ce-2def-11de-9eba-00144feabdc0"
 	],
-	"coffee-validation": [
+	"coffee-evaluation": [
 		"76b018c8-8c60-11dc-b887-0000779fd2ac",
 		"e994faf8-1eb8-11e7-a454-ab04428977f9",
 		"0f48a9dc-16b0-11e6-b197-a4af20d5575e",
@@ -135,7 +135,7 @@
 		"b7728364-b276-11e6-a37c-f4a01f1b0fa1",
 		"664e98ec-8574-11d9-9011-00000e2511c8"
 	],
-	"copper-validation": [
+	"copper-evaluation": [
 		"f199cd8e-a5aa-4202-9965-3c71748401eb",
 		"bbd0adc1-442d-4662-bf13-9a641807b378",
 		"a83daafa-c1cc-11e4-abb3-00144feab7de",
@@ -162,7 +162,7 @@
 		"1f881204-5ec1-11e4-a807-00144feabdc0",
 		"fd9d83a8-cc5a-3f1a-a02b-eab247bc8e64"
 	],
-	"corn-validation": [
+	"corn-evaluation": [
 		"08e56000-616d-11dc-bf25-0000779fd2ac",
 		"202c6786-33ea-11dd-869b-0000779fd2ac",
 		"c26d3436-1d96-11dd-983a-000077b07658",
@@ -189,7 +189,7 @@
 		"076b19ea-bcbe-11df-89ef-00144feab49a",
 		"c26d3746-1a9c-11e5-8201-cbdb03d71480"
 	],
-	"cotton-validation": [
+	"cotton-evaluation": [
 		"400d438c-f737-11df-9b06-00144feab49a",
 		"7c8be86a-3ecc-11d9-8e70-00000e2511c8",
 		"f5cf62da-5d02-11dd-8d38-000077b07658",
@@ -216,7 +216,7 @@
 		"7db82dbe-c56e-11df-9563-00144feab49a",
 		"9587cec6-d8e9-11de-99ce-00144feabdc0"
 	],
-	"crude-oil-validation": [
+	"crude-oil-evaluation": [
 		"1622c125-db3c-3436-86f0-8f59beb252a2",
 		"e0411850-2f3a-11e2-8e4b-00144feabdc0",
 		"d051c996-bd49-11d9-87aa-00000e2511c8",
@@ -243,7 +243,7 @@
 		"e8e76eda-3b68-11e1-a09a-00144feabdc0",
 		"d8e777ea-cd02-11d9-aa26-00000e2511c8"
 	],
-	"gold-validation": [
+	"gold-evaluation": [
 		"e31b0782-d970-11e0-b52f-00144feabdc0",
 		"3c06b13e-eb1f-11df-811d-00144feab49a",
 		"cd86ed42-40f9-11e5-b98b-87c7270955cf",
@@ -270,7 +270,7 @@
 		"eb2f570a-8a34-11e6-8cb7-e7ada1d123b1",
 		"cba20454-7b75-11e2-95b9-00144feabdc0"
 	],
-	"iron-ore-validation": [
+	"iron-ore-evaluation": [
 		"648d6807-0161-4706-a5b2-2e255e00e7cc",
 		"59330cfa-11fe-11e2-bbfd-00144feabdc0",
 		"49332406-e8a8-11e4-baf0-00144feab7de",
@@ -297,7 +297,7 @@
 		"a76ca0ea-de69-11e4-ba43-00144feab7de",
 		"559a92a6-aafd-11e6-9cb3-bb8207902122"
 	],
-	"lithium-validation": [
+	"lithium-evaluation": [
 		"35089ffd-aed5-48bd-83dc-df6d9c43ac00",
 		"fb1fa29b-7f2b-448b-ba47-05f16eccad97",
 		"11174a40-62f7-11e7-8814-0ac7eb84e5f1",
@@ -324,7 +324,7 @@
 		"423077d0-949e-4793-81a8-ee8e2982623e",
 		"707e7a39-f357-484a-8efc-b0b7dc475600"
 	],
-	"natural-gas-validation": [
+	"natural-gas-evaluation": [
 		"00fdc70e-1482-4ce6-ba43-a802550838d4",
 		"6fce29e0-1793-11d9-9ac5-00000e2511c8",
 		"c4900678-bc9c-4aca-9ad6-fb5b2f1a654b",
@@ -351,7 +351,7 @@
 		"92eac354-6cfc-11e1-a7c7-00144feab49a",
 		"d0443c62-7b26-11e0-9b06-00144feabdc0"
 	],
-	"palm-oil-validation": [
+	"palm-oil-evaluation": [
 		"058f1303-e4b4-392a-a67b-c3fa9632b816",
 		"63b3448e-f34f-11e0-b11b-00144feab49a",
 		"f88cb13a-fb45-11e2-8650-00144feabdc0",
@@ -378,7 +378,7 @@
 		"c4d30e14-884f-11df-aade-00144feabdc0",
 		"f2c6a6bc-24c4-11df-8be0-00144feab49a"
 	],
-	"poultry-validation": [
+	"poultry-evaluation": [
 		"b5068b0e-a151-11de-a88d-00144feabdc0",
 		"e5d29616-47e0-11da-a949-00000e2511c8",
 		"4cfcb519-fa4d-36d6-94ff-bc699a411971",
@@ -405,7 +405,7 @@
 		"2897ca9e-91a1-3c4f-9dc7-782d1b16a475",
 		"4a9ae9ae-3d19-11df-b81b-00144feabdc0"
 	],
-	"rice-validation": [
+	"rice-evaluation": [
 		"0ca99966-afca-11e7-aab9-abaa44b1e130",
 		"414c5bca-a210-11de-81a6-00144feabdc0",
 		"745bab1e-5dc9-11e3-95bd-00144feabdc0",
@@ -432,7 +432,7 @@
 		"bf26be8a-ce20-38d7-a703-6ab3bf9e6f41",
 		"db3541d2-19e7-11dd-ba02-0000779fd2ac"
 	],
-	"silver-validation": [
+	"silver-evaluation": [
 		"02398866-4419-11e0-8f20-00144feab49a",
 		"c5a4d9ea-36e0-47ca-8433-f01be19e6980",
 		"a8fed910-2171-11df-830e-00144feab49a",
@@ -459,7 +459,7 @@
 		"691290bd-a2ec-4487-becc-8c8eb4c71c27",
 		"1c28bacd-6036-39c4-b5c3-21595d1f6676"
 	],
-	"sugar-validation": [
+	"sugar-evaluation": [
 		"e68760ac-acd4-11de-91dc-00144feabdc0",
 		"51f828de-31ba-11df-9ef5-00144feabdc0",
 		"0ada64d6-b4bc-322f-95a2-cf16319426f0",
@@ -486,7 +486,7 @@
 		"075507f4-e41a-11d9-a754-00000e2511c8",
 		"c4107f06-9661-11de-84d1-00144feabdc0"
 	],
-	"wheat-validation": [
+	"wheat-evaluation": [
 		"9cc469a6-597a-11dc-aef5-0000779fd2ac",
 		"8d3d708a-18ae-11db-b02f-0000779e2340",
 		"d193c5fc-4e35-11e4-bfda-00144feab7de",
@@ -513,7 +513,7 @@
 		"f6f83c70-c627-11dd-a741-000077b07658",
 		"b124beea-e1f4-11df-a064-00144feabdc0"
 	],
-	"zinc-validation": [
+	"zinc-evaluation": [
 		"26becf36-33c6-11e2-9ce7-00144feabdc0",
 		"5b3059bc-a473-11db-b0ef-0000779e2340",
 		"89442e08-3fc2-11da-8394-00000e2511c8",
