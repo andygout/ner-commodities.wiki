@@ -1,3 +1,9 @@
+⚠️ This wiki page is deprecated ⚠️
+
+[`commodities-patterns.json`](https://github.com/andygout/ner-commodities/blob/main/commodities-patterns.json) is no longer ignored by Git so the information in this wiki can now be found in that file.
+
+---
+
 The first list of 40 commodities to train the model on were as follows:
 ```
 [
